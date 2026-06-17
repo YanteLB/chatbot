@@ -6,58 +6,63 @@
 
 }
 
+
+
 body
 {
     font-family: Arial, sans-serif;
     background-color: #e0e0e0;
 }
 
-.chat-window{
+#chat-window{
     border: 1px solid lightgray;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     position: absolute;
     bottom: 60px;
     right: 20px;
-    height: 400px;
-    width:300px;
+    height: 70%;
+    width:30%;
     display: flex;
     flex-direction: column;  
     justify-content: space-between; 
     border-radius: 5px;
     
-   .chat-area, .user-input 
+   #chat-area, #user-input 
     {
         font-family: "Raleway", sans-serif;
     }
     
    /*close button*/
-    .close-btn
+    #close-btn
     {
         border: none;
+        min-width: 0;
+        min-height: 0;
         padding: 5px 10px; 
         border-radius: 5px 5px 0 0;
         background-color: grey;
         color: white;
+        font-size: 1em;
+        height: 50px;
     }
     
-    .chat-area
+    #chat-area
     {
-        flex-grow: 1;
+        flex: 1;
+        min-width: 0;
+        min-height: 0;
         border-bottom: 1px solid lightgray; 
         padding:0 10px;
-        overflow-y: scroll; 
-        font-size: 14px;
-    
-            /*chat bubbles*/
+        overflow-y: auto; 
+        font-size: 1em;
 
         p
         {
             border-radius: 5px;
-            width: 80%;
             margin: 8px 0; 
         }
 
-        .model-chat
+        #model-chat
         {
             display: flex;
             justify-content: flex-start;
@@ -68,7 +73,7 @@ body
             }
         }
 
-        .user-chat
+        #user-chat
         {
             display: flex;
             justify-content: flex-end;
@@ -82,7 +87,7 @@ body
         }
     }
     
-    .input-area
+    #input-area
     {
         height: 50px;
         display: flex;
@@ -91,33 +96,37 @@ body
         gap: 10px;
         padding: 0 10px;
 
-        .user-input
+        #user-input
         {
+            display: flex;
             height: 30px;
             padding: 5px;
             border: none;
             flex-grow: 1;
+            min-width: 0;
+            min-height: 0;
             border-radius: 5px;
             background-color: var(--grey);
-            font-size: 14px;
+            font-size: 1.2em;
+            position: relative;
             
         }
 
-        .user-input:focus
+        #user-input:focus
         {
             outline: none;
             box-shadow: 0 0 5px var(--blue);
         }
         
-        .send-btn
+        #send-btn
         {
-            height: 40px;
-            width: 40px;
+            height: 50px;
+            width: 50px;
             border: none;
             padding: 5px 10px;
             border-radius: 100%;
             background-color: var(--blue);
-            
+            font-size: 1.5em;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -125,7 +134,7 @@ body
             transition: background-color 0.3s ease;
 
         }
-        .send-btn:hover
+        #send-btn:hover
         {
             background-color: #0a9cd8;
             cursor: pointer;

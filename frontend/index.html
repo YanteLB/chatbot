@@ -5,28 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jack Sparrow AI</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="chat-window">
-        <button class="close-btn"><i class="fa fa-times" aria-hidden="true"></i> close</button>
-        <div class="chat-area">
-            <div class="model-chat">
-                <p>Hi, how can I help you</p>
-            </div>
-            <div class="user-chat">
-                <p>Hi, how can I help you</p>
-            </div>
+    <section id="chat-window">
+        <button id="close-btn"><i class="fa fa-times" aria-hidden="true"></i> close</button>
+        <div id="chat-area">
+            
         </div>
-        <div class="input-area">
-            <input type="text" class="user-input" placeholder="Ask me anything...">
-            <button class="send-btn"><i class="fa fa-paper-plane fa-lg" aria-hidden="true"></i></button>
+        <div id="input-area">
+            <input type="text" id="user-input" placeholder="Ask me anything...">
+            <button id="send-btn"><i class="fa fa-paper-plane fa-lg" aria-hidden="true"></i></button>
         </div>
     </section>
    <script src="main.js"></script> 
